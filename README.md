@@ -48,7 +48,7 @@ A Slack bot that explains IT concepts through Premier League analogies. It has a
 
 ## Currently Learning
 
-- AWS Solutions Architect Associate (in progress)
+- AWS Solutions Architect Associate (exam scheduled)
 - Data structures and algorithms in Python
 - Container and supply chain security
 - AI agents and Machine Learning

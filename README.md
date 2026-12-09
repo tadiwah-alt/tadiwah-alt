@@ -20,7 +20,7 @@ I build RESTful APIs, database-driven applications, containerized services, and 
 
 **Tools & Systems**
 - Docker, Docker Compose
-- Git, GitHub, Linux (RHEL 8/9)
+- Git, GitHub, Linux 
 - Networking fundamentals (Cisco CCNA: Introduction to Networks)
 - Authentication, MFA, secure application design
 

@@ -71,9 +71,15 @@ A Slack bot that explains IT concepts through Premier League analogies. It has a
 
 ---
 
+
+### Certifications
+- **[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/a21f4ae6-dba2-4c67-8982-13eeb28a0e97/public_url)** — *Amazon Web Services (Issued Dec 2026)*
+- **Red Hat Enterprise Linux Administration (RHEL 8/9)**
+- **Cisco CCNA: Introduction to Networks**
+
+
 ## 🌱 Currently Learning
 
-- AWS Solutions Architect Associate (studying)
 - Data structures and algorithms in Python
 - Observability: Prometheus, Grafana and alerting
 - Container and supply chain security
